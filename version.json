@@ -1,0 +1,9 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/jbueta/coffer-releases/releases/download/v1.2.0/Coffer-v1.2.0.apk",
+  "sha256": "e5343815db7aca260ce9ec7ed227c8c35363db8286d7dbe10fb20cf07f673701",
+  "sizeBytes": 15461899,
+  "releaseNotes": "Coffer v1.2.0 signed release with verified SHA-256 checksum.",
+  "publishedAt": "2026-12-25T14:48:23Z"
+}

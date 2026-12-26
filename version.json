@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.1",
-  "apkUrl": "https://github.com/jbueta/coffer-releases/releases/download/v1.2.1/Coffer-v1.2.1.apk",
-  "sha256": "e3b2cb97cc822f65f08b99ca09a3ab594e3298be7bd37104d4c156e66ebfca62",
-  "sizeBytes": 15462003,
-  "releaseNotes": "Coffer v1.2.1 signed release with verified SHA-256 checksum.",
-  "publishedAt": "2026-12-25T16:02:15Z"
+  "versionCode": 5,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/jbueta/coffer-releases/releases/download/v1.3.0/Coffer-v1.3.0.apk",
+  "sha256": "1992b8d71cf6692c26f03998ff79dbeb17c78e0a61054dac4b21da1a823243dc",
+  "sizeBytes": 15512819,
+  "releaseNotes": "Coffer v1.3.0 signed release with verified SHA-256 checksum.",
+  "publishedAt": "2026-12-26T11:01:15Z"
 }
